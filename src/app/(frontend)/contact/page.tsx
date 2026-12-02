@@ -16,7 +16,7 @@ export default function Page() {
       <h1 className="sr-only">Contact</h1>
       <a
         className="flex min-h-12 items-center hover:text-muted md:min-h-13"
-        href="mailto:dminowa@gmail.com"
+        href="mailto:dminowa66@gmail.com"
         aria-label="Email Daisuke Minowa"
       >
         Email
@@ -24,7 +24,7 @@ export default function Page() {
       {/* メールのアプリを設定していないと mailto は何も起きないので、押すとアドレスをコピーできるようにもする。 */}
       <CopyButton
         className="-mt-2 mb-2 min-h-11 text-sm tracking-[0.04em] text-muted"
-        text="dminowa@gmail.com"
+        text="dminowa66@gmail.com"
       />
       <a
         className="flex min-h-12 items-center hover:text-muted md:min-h-13"
