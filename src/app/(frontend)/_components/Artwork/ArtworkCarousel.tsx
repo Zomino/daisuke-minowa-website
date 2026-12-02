@@ -56,8 +56,8 @@ export default function ArtworkCarousel({ artwork, ...rest }: ArtworkCarouselPro
                 )}
                 <dl className="mt-5 grid grid-cols-[auto_1fr] gap-2">
                   <dt>Dimensions:</dt>
-                  {/* 掛け算の記号を使う。 */}
-                  <dd>{`${item.width_cm} \u00D7 ${item.height_cm} cm`}</dd>
+                  {/* 絵の寸法の慣習に合わせて、高さ × 幅の順にする。掛け算の記号を使う。 */}
+                  <dd>{`${item.height_cm} \u00D7 ${item.width_cm} cm`}</dd>
                   <dt>Date:</dt>
                   <dd>
                     {date ? (
